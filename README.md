@@ -1,6 +1,6 @@
 # AI Product Studio
 
-AI Product Studio is a free coach that helps nonprofit builders pressure-test a product idea before they build it. It runs inside your own Claude, ChatGPT, or Gemini. In about thirty minutes it takes you from a story about one real person to a first plan for your product, called a product requirements document (PRD), plus the questions to answer before anyone builds.
+AI Product Studio is a free coach that helps nonprofit builders pressure-test a product idea before they build it. It runs inside your own Claude, ChatGPT, or Gemini. In about thirty minutes it takes you from an idea to a first plan for your product, called a product requirements document (PRD), plus the questions to answer before anyone builds.
 
 You make the decisions. The coach asks the questions, names the assumptions your idea rests on, and writes your answers into a plan. Read that plan yourself before anyone builds from it, whether that's a developer or an AI tool.
 
