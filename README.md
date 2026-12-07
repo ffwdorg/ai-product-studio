@@ -20,9 +20,9 @@ After the PRD you choose what's next: **Fill the gaps**, **Review**, or **Build 
 
 If your idea is a tool only you will use, like a personal tracker, the coach says so and offers to help you make a simple version instead. The studio is for products other people will use.
 
-You can also name a command at any point.
+You can jump to any step, or redo one, at any point. Type the step's name in the chat, or say what you want in your own words. These aren't slash commands.
 
-| Command | What it does |
+| Step | What it does |
 |---|---|
 | **Idea** | Starts the session and shows your problem back for you to fix |
 | **AI jobs** | Lists what AI can do for the people you serve and marks the best fits |
