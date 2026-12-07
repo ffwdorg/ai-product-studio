@@ -6,7 +6,7 @@ You make the decisions. The coach asks the questions, names the assumptions your
 
 Built by [Fast Forward](https://ffwd.org), the accelerator for tech nonprofits. It uses the same lens Fast Forward uses with the organizations it funds. Fast Forward never sees what you type.
 
-**[Download ai-product-studio.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip)**
+**[Download ai-product-studio.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip)** for Claude or Gemini, or **[ai-product-studio-chatgpt.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio-chatgpt.zip)** for ChatGPT.
 
 ## How it works
 
@@ -36,17 +36,13 @@ You can jump to any step, or redo one, at any point. Type the step's name in the
 
 ## Install
 
-Pick the AI you already use. Installing takes about a minute.
+Download the zip for your AI and keep it zipped. Then add it to the AI you already use. Each company keeps its own setup steps current, so follow theirs:
 
-### Claude (claude.ai or the desktop app)
+- **Claude** (claude.ai or the desktop app): [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude). Download [ai-product-studio.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip). Open **Customize** in the sidebar, then **Skills** or **Plugins** (whichever your account shows), and upload the zip. On Free, Pro, and Max plans, skills only appear once file creation is turned on in **Settings**.
+- **ChatGPT**: [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). Download [ai-product-studio-chatgpt.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio-chatgpt.zip), which is built for ChatGPT. Open **Plugins** in the sidebar, then **Add**, and upload it. If you do not see Plugins yet, it is still rolling out to your plan.
+- **Gemini** (gemini.google.com): [Create & manage skills for Gemini Apps](https://support.google.com/gemini/answer/17094296). Download [ai-product-studio.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip). Open **Customize**, then **Skills**, then **Create**, then **Upload**, and choose the zip. Needs a personal Google account. Work and school accounts cannot use skills yet.
 
-1. Download [ai-product-studio.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip).
-2. On a Free, Pro, or Max plan, first open **Settings**, then **Capabilities**, and turn on **Code execution and file creation**. Skills do not appear until it is on. Team and Enterprise plans have it on already unless an owner turned it off.
-3. In Claude, open **Customize**, then **Skills**.
-4. Click **+**, then **Create skill**, then **Upload a skill**, and choose the zip.
-5. Start a new chat and type **Start the AI Product Studio**, or describe your idea. The coach takes it from there.
-
-Works on Free, Pro, Max, Team, and Enterprise plans. On Team and Enterprise, you can share it with colleagues from the **...** menu next to it, and an owner can publish it to the whole organization.
+Then start a new chat and type **Start the AI Product Studio**. The coach takes it from there.
 
 ### Claude Code
 
@@ -58,31 +54,6 @@ claude plugin install ai-product-studio@ai-product-studio
 ```
 
 Inside a Claude Code session, `/plugin marketplace add` and `/plugin install` do the same. Start it with `/ai-product-studio:ai-product-studio` (type `/ai-product-studio` and pick it from the list). Claude Code also gets **Grill**, **Review**, and **Build plan** as separate skills you can run on their own. To pick up a new version, run `claude plugin update ai-product-studio@ai-product-studio`, or turn on auto-update for this marketplace under **Marketplaces** in `/plugin`.
-
-### Gemini
-
-Works at gemini.google.com and in the Gemini app on Mac.
-
-1. Download [ai-product-studio.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip). No need to unzip it.
-2. In Gemini, open **Customize** in the sidebar (under **More** if you don't see it), then **Skills**.
-3. Click **Create**, then **Upload**, and choose the zip.
-4. Review the skill and click **Create**.
-5. Start a new chat and type **Start the AI Product Studio**, or type `/` to pick the skill.
-
-You need to be 18 or older with **Keep Activity** turned on. To update, upload the new zip again. Gemini cannot pull from GitHub.
-
-If Gemini replies that it cannot load the skill's instructions, you are signed in to a Google Workspace account whose admin has not allowed skills. Use a personal Google account, or ask your admin.
-
-### ChatGPT
-
-Works on ChatGPT Business, Enterprise, Healthcare, and Edu. Free, Go, Plus, and Pro plans do not have skills yet.
-
-1. Download [ai-product-studio.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip).
-2. In ChatGPT, open **Plugins** in the sidebar, then the **Skills** tab.
-3. Click **Create**, then **Upload from your computer**, and choose the zip.
-4. Start a new chat and type **Start the AI Product Studio**, or describe your idea.
-
-ChatGPT scans every uploaded skill before it is available. If your workspace has uploads turned off, ask an admin.
 
 ## Before you start
 
@@ -96,7 +67,7 @@ Pick for you. Hand you a finished build spec: the PRD is a first plan, and Build
 
 ## Staying updated
 
-If you uploaded the zip, you have the version you uploaded. The download link above is always the latest. To update, download it again, remove the old skill, and upload the new one. Claude Code users update with the command above. Ask the coach "what version are you" at any time.
+If you uploaded the zip, you have the version you uploaded. The download link above is always the latest. To update, download it again, remove the old skill or plugin, and upload the new one. Claude Code users update with the command above. Ask the coach "what version are you" at any time.
 
 ## Help us improve
 
