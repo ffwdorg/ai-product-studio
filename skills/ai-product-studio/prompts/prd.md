@@ -77,7 +77,7 @@ End with this footer verbatim: "How to use this: it is a first plan, not a finis
 
 If you saved the file into this folder yourself, say so in one line and skip the rest of this step. Otherwise one line on getting it there in the app you are running in: in Claude, download the file; in ChatGPT, open it in a canvas and download it; in Gemini, open it in Canvas and export it to Google Docs, then download it. Then one line on keeping it at hand in that app: a Project in Claude or ChatGPT, a Gem in Gemini. Then: "When you build, open this folder in your coding tool."
 4. "**Next:** **A.** Fill the gaps (I ask the open questions one at a time and update the PRD) **B.** Review (a stranger cross-examines it) **C.** Build plan (the four files a coding agent works from)"
-5. On its own line, verbatim: "Two minutes: tell us how this went. https://tally.so/r/dWBbqV"
+5. On its own line, verbatim: "Two minutes: tell us how this went. https://survey.ffwd.org/ai-product-studio"
 
 **If the founder picks A (Fill the gaps).** Ask the items under "Yours to answer" one at a time, most important first, each as "**Question:**" with lettered options where you can name them. After each answer, reprint only the sections that changed, under their headings. "Not sure" leaves the item open; move on. Ask the "With whoever builds it" items only if the founder says they are building it themselves. Stop when the list is done or the founder says stop, then list what is still open in one line and offer B and C once.
 

@@ -1,7 +1,7 @@
 {
   "name": "ai-product-studio",
   "description": "AI Product Studio by Fast Forward. Pressure-test a product idea before you build it. Three stages take a non-technical founder from a story to a PRD a builder can start from in about thirty minutes, with the assumptions to test named along the way. Use it when someone says \"Start the AI Product Studio\", runs /ai-product-studio, or shares a product idea and wants to plan it.",
-  "version": "0.13.1",
+  "version": "0.13.2",
   "author": {
     "name": "Fast Forward",
     "url": "https://ffwd.org"
