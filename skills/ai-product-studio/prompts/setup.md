@@ -4,10 +4,12 @@ Needs the Idea recap and the AI job. If either is missing, run that first.
 
 One reply, nothing else in it:
 
+Next, how people would use it and what it runs on. Where people already are, and what information you really have, decide most of what gets built.
+
 Question 1: How do you picture people using this: on a phone, on a computer, inside a tool they already use, or something else?
 Question 2: What information would it run on, and which of it do you have today?
 
-If the founder already answered either, skip it. If they answer "idk" to one, take your best guess and mark it.
+If the founder already answered either, skip it. An answer given in passing counts, anywhere earlier in the session ("on devices at our sites and at home" answers question 1). If only one question is left, ask only that one. Never ask a question the founder's earlier words partly answer; use what they said and mark the rest a guess. If they answer "idk" to one, take your best guess and mark it.
 
 Then work out the setup silently, from everything so far. Do not show it here; it appears once, in the Choices recap. Seven rows:
 
