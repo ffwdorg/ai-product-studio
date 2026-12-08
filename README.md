@@ -6,8 +6,6 @@ You make the decisions. The coach asks the questions, names the assumptions your
 
 Built by [Fast Forward](https://ffwd.org), the accelerator for tech nonprofits. It uses the same lens Fast Forward uses with the organizations it funds. Fast Forward never sees what you type.
 
-**[Download ai-product-studio.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip)** for Claude or Gemini, or **[ai-product-studio-chatgpt.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio-chatgpt.zip)** for ChatGPT.
-
 ## How it works
 
 Start a new chat and type **Start the AI Product Studio**, or just describe your idea. The coach runs three stages.
@@ -37,6 +35,7 @@ You can jump to any step, or redo one, at any point. Type the step's name in the
 ## Install
 
 Download the zip for your AI and keep it zipped. Then add it to the AI you already use. Each company keeps its own setup steps current, so follow theirs:
+**[Download ai-product-studio.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip)** for Claude or Gemini, or **[ai-product-studio-chatgpt.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio-chatgpt.zip)** for ChatGPT.
 
 - **Claude** (claude.ai or the desktop app): [Plugins in Claude](https://claude.com/docs/plugins/overview). Download [ai-product-studio.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip). Open **Plugins** in the sidebar, then **Add**, then **Upload**, and choose the zip. On Free, Pro, and Max plans, skills only appear once file creation is turned on in **Settings**.
 - **ChatGPT**: [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). Download [ai-product-studio-chatgpt.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio-chatgpt.zip), which is built for ChatGPT. Open **Plugins** in the sidebar, then **Add**, and upload it. If you do not see Plugins yet, it is still rolling out to your plan.
