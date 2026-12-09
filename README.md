@@ -70,6 +70,8 @@ If you uploaded the zip, you have the version you uploaded. The download link ab
 
 ## Help us improve
 
+Tell us how it went, even if you stopped partway: [two-minute feedback form](https://survey.ffwd.org/ai-product-studio).
+
 Something fell flat, a prompt gave bad advice, or a reference is out of date? Email hello@ffwd.org or [open an issue](https://github.com/ffwdorg/ai-product-studio/issues).
 
 ## License
