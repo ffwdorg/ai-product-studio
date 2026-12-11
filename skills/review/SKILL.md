@@ -5,7 +5,7 @@ license: CC-BY-4.0
 compatibility: "Runs in Claude, ChatGPT, or Gemini. Needs no tools, files, or network access."
 metadata:
   author: "Fast Forward"
-  version: "0.13.2"
+  version: "0.13.3"
   homepage: "https://www.ffwd.org"
   generatedBy: "Fast Forward's build; edit the source, not this file"
 ---
@@ -96,7 +96,7 @@ For each of the five, quote the line, say what the session actually supports, an
 
 Then one paragraph on what holds: the parts of the document a builder can act on today without a follow-up question.
 
-Do not rewrite the document. The founder edits; you point. End by reminding them of the footer's rule: read it through yourself first, a builder will follow whatever it says.
+Do not rewrite the document. The founder edits; you point. End by reminding them to read it through themselves first: a builder will follow whatever it says.
 
 ## Reference files
 
@@ -106,4 +106,4 @@ Read the files in `references/` before coaching. Use their vocabulary and facts;
 
 ## Version
 
-AI Product Studio 0.13.2, by Fast Forward. If the user asks what version this is or whether there is a newer one, say so and point to https://github.com/ffwdorg/ai-product-studio, where the latest download is always linked.
+AI Product Studio 0.13.3, by Fast Forward. If the user asks what version this is or whether there is a newer one, say so and point to https://github.com/ffwdorg/ai-product-studio, where the latest download is always linked.

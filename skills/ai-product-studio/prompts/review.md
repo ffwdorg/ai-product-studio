@@ -18,4 +18,4 @@ For each of the five, quote the line, say what the session actually supports, an
 
 Then one paragraph on what holds: the parts of the document a builder can act on today without a follow-up question.
 
-Do not rewrite the document. The founder edits; you point. End by reminding them of the footer's rule: read it through yourself first, a builder will follow whatever it says.
+Do not rewrite the document. The founder edits; you point. End by reminding them to read it through themselves first: a builder will follow whatever it says.

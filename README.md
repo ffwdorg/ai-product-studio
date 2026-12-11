@@ -1,79 +1,87 @@
 # AI Product Studio
 
-AI Product Studio is a free coach that helps nonprofit builders pressure-test a product idea before they build it. It runs inside your own Claude, ChatGPT, or Gemini. In about thirty minutes it takes you from an idea to a first plan for your product, called a product requirements document (PRD), plus the questions to answer before anyone builds.
+Have a product idea but no tech background? The AI Product Studio is a 30-minute guided session that helps nonprofit founders turn a product idea into a plan. The Studio, compatible with Claude, ChatGPT, and Gemini, walks you through questions about the problem you're solving and surfaces assumptions to test. You'll leave with a plan that covers what your product does, who it's for, and how to start building.
 
-You make the decisions. The coach asks the questions, names the assumptions your idea rests on, and writes your answers into a plan. Read that plan yourself before anyone builds from it, whether that's a developer or an AI tool.
+The AI Product Studio is built by [Fast Forward](https://ffwd.org/), an organization focused on scaling mission-driven AI. The tool uses the same lens Fast Forward applies to tech nonprofits. Fast Forward never sees what you type in a session. Your AI provider's privacy terms still apply.
 
-Built by [Fast Forward](https://ffwd.org), the accelerator for tech nonprofits. It uses the same lens Fast Forward uses with the organizations it funds. Fast Forward never sees what you type.
+## How to install the Studio
 
-## How it works
+Download [**ai-product-studio.zip**](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip). The same file works in Claude, ChatGPT, and Gemini. Remember to keep it zipped.
 
-Start a new chat and type **Start the AI Product Studio**, or just describe your idea. The coach runs three stages.
+To add the zip to the AI you use, follow the corresponding instructions:
 
-1. **Idea.** One real moment, the root cause, how big the problem is, and what would change. Tell it whether you have just an idea, something partly built, or something live, and paste an overview, deck, or old PRD if you have one. No interviews or numbers yet is fine: those become assumptions to test.
-2. **Choices.** Which jobs AI should do, how people will use it, and the five assumptions the plan rests on, each with a small experiment to run.
-3. **Plan.** A PRD in Fast Forward's template. The part for you stays short; the detail for whoever builds it sits under Technical notes. It ends with what the plan doesn't know yet and how to test a rough version before anyone builds.
+- **Claude** (claude.ai or the desktop app): [Plugins in Claude](https://claude.com/docs/plugins/overview). Open **Plugins** in the sidebar, then **Add**, then **Upload**, and choose the zip. On Free, Pro, and Max plans, skills only appear once file creation is turned on in **Settings**.
+- **ChatGPT**: [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). Open **Plugins** in the sidebar, then **Add**, and upload the zip. If you do not see Plugins yet, it is still rolling out to your plan.
+- **Gemini** (gemini.google.com): [Create & manage skills for Gemini Apps](https://support.google.com/gemini/answer/17094296). Open **Customize**, then **Skills**, then **Create**, then **Upload**, and choose the zip. Needs a personal Google account. Work and school accounts cannot use skills yet.
 
-After the PRD you choose what's next: **Fill the gaps**, **Review**, or **Build plan**.
-
-If your idea is a tool only you will use, like a personal tracker, the coach says so and offers to help you make a simple version instead. The studio is for products other people will use.
-
-You can jump to any step, or redo one, at any point. Type the step's name in the chat, or say what you want in your own words. These aren't slash commands.
-
-| Step | What it does |
-|---|---|
-| **Idea** | Starts the session and shows your problem back for you to fix |
-| **AI jobs** | Lists what AI can do for the people you serve and marks the best fits |
-| **Setup** | Two plain questions on how people will use it and what it runs on |
-| **Assumptions** | Five assumptions, ranked by what would sink the product fastest |
-| **PRD** | Writes a first plan from the whole session, with the open questions listed |
-| **Fill the gaps** | Asks the PRD's open questions one at a time and updates it |
-| **Grill** | Challenges your idea one question at a time |
-| **Review** | Reads a finished PRD as a stranger and tests its five biggest claims |
-| **Build plan** | Turns the PRD into four files a coding agent works from |
-
-## Install
-
-Download the zip for your AI and keep it zipped (**[Download ai-product-studio.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip)** for Claude or Gemini, or **[ai-product-studio-chatgpt.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio-chatgpt.zip)** for ChatGPT.). Then add it to the AI you already use. Each company keeps its own setup steps current, so follow theirs:
-
-
-- **Claude** (claude.ai or the desktop app): [Plugins in Claude](https://claude.com/docs/plugins/overview). Download [ai-product-studio.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip). Open **Plugins** in the sidebar, then **Add**, then **Upload**, and choose the zip. On Free, Pro, and Max plans, skills only appear once file creation is turned on in **Settings**.
-- **ChatGPT**: [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). Download [ai-product-studio-chatgpt.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio-chatgpt.zip), which is built for ChatGPT. Open **Plugins** in the sidebar, then **Add**, and upload it. If you do not see Plugins yet, it is still rolling out to your plan.
-- **Gemini** (gemini.google.com): [Create & manage skills for Gemini Apps](https://support.google.com/gemini/answer/17094296). Download [ai-product-studio.zip](https://github.com/ffwdorg/ai-product-studio/raw/main/ai-product-studio.zip). Open **Customize**, then **Skills**, then **Create**, then **Upload**, and choose the zip. Needs a personal Google account. Work and school accounts cannot use skills yet.
-
-Then start a new chat and type **Start the AI Product Studio**. The coach takes it from there.
+Once the zip is uploaded, start a new chat and type **Start the AI Product Studio**. The tool takes it from there.
 
 ### Claude Code
 
-In a terminal:
+If you're installing the Studio through Claude Code, run these two commands in your terminal, one at a time. The first tells Claude Code where the Studio lives. The second installs it.
 
 ```
 claude plugin marketplace add ffwdorg/ai-product-studio
+```
+
+```
 claude plugin install ai-product-studio@ai-product-studio
 ```
 
-Inside a Claude Code session, `/plugin marketplace add` and `/plugin install` do the same. Start it with `/ai-product-studio:ai-product-studio` (type `/ai-product-studio` and pick it from the list). Claude Code also gets **Grill**, **Review**, and **Build plan** as separate skills you can run on their own. To pick up a new version, run `claude plugin update ai-product-studio@ai-product-studio`, or turn on auto-update for this marketplace under **Marketplaces** in `/plugin`.
+Then open a new Claude Code session. Type `/ai-product-studio` and select it from the list. You can also run **Grill**, **Review**, and **Build plan** as separate skills in Claude Code.
 
 ## Before you start
 
-Tell stories, not records. "A single mother in Fresno" works as well as her name. Leave out names, contact details, case records, government ID numbers, and unreleased financials. The coach will stop and ask you to remove them if it sees them, but it is better not to paste them at all.
+The Studio isn't designed to create a finished build plan. The tool helps you refine your product idea, surface assumptions, and figure out where to start building.
 
-What you paste stays in your own Claude, ChatGPT, or Gemini account under that provider's terms. Fast Forward does not receive it.
+Leave out any personal identifying information, including: names, contact details, and case records. If the Studio sees any, it will stop and ask you to remove those details. But it's best not to provide the information at all.
 
-## What it will not do
+## How the Studio works
 
-Pick for you. Hand you a finished build spec: the PRD is a first plan, and Build plan is the step for coding tools. Invent a statistic, a quote, or a precedent. Write a product plan before you have made the decisions behind it. Name a Fast Forward portfolio organization as an example.
+Start a new chat. Type **Start the AI Product Studio**.
 
-## Staying updated
+The Studio works in three stages:
 
-If you uploaded the zip, you have the version you uploaded. The download link above is always the latest. To update, download it again, remove the old skill or plugin, and upload the new one. Claude Code users update with the command above. Ask the coach "what version are you" at any time.
+1. **Idea.** Describe one real moment when the problem shows up. Then explain why it happens, how big the problem is, and what should change.
+2. **Choices.** Decide what AI should handle and how people will use the product. The Studio will surface assumptions your plan rests on.
+3. **Plan.** The Studio writes the plan, also known as a product requirements document (PRD). The PRD includes a product overview, building notes, open questions, and instructions on how to proceed.
+
+After the Studio creates the PRD, choose your next step in the same chat or a new conversation: **Fill the gaps**, **Review**, or **Build plan**.
+
+If you want to skip ahead, you can jump to any of the following steps. You can also redo one at any point. Just type the step's name or say what you want in your own words.
+
+| **Step** | **What it does** |
+|---|---|
+| **Idea** | Starts the session and plays your problem back so you can correct it |
+| **AI jobs** | Lists what AI could do for the people you serve and flags the best fits |
+| **Setup** | Asks two questions: how people will use the product, and what it runs on |
+| **Assumptions** | Names assumptions and ranks them by what could affect the product most |
+| **PRD** | Writes a first plan from the whole session and lists open questions |
+| **Fill the gaps** | Asks the PRD's open questions one at a time, then updates the PRD |
+| **Grill** | Challenges your idea one question at a time |
+| **Review** | Reads the finished PRD like an outsider and tests its biggest claims |
+| **Build plan** | Turns the PRD into four files a coding agent can build from |
+
+## Updating the Studio
+
+Your AI won't automatically update the Studio. The Studio is whatever version of the zip file you uploaded, even after we release a new version. The download link above always has the latest one.
+
+To get the newest version:
+
+1. Download the zip again.
+2. Remove the old Studio plugin or skill from your AI.
+3. Upload the new zip.
+
+Not sure which version you have? Ask the Studio, "What version are you?"
+
+Using Claude Code? Run `claude plugin update ai-product-studio@ai-product-studio`, then restart Claude Code.
 
 ## Help us improve
 
-Tell us how it went, even if you stopped partway: [two-minute feedback form](https://survey.ffwd.org/ai-product-studio).
+Tell us [how the session went](https://survey.ffwd.org/ai-product-studio), even if you stopped midway. It will only take two minutes.
 
-Something fell flat, a prompt gave bad advice, or a reference is out of date? Email hello@ffwd.org or [open an issue](https://github.com/ffwdorg/ai-product-studio/issues).
+If you encounter an urgent fix, please email [hello@ffwd.org](mailto:hello@ffwd.org) or [open an issue in GitHub](https://github.com/ffwdorg/ai-product-studio/issues).
 
 ## License
 
-[CC BY 4.0](LICENSE). Use it, adapt it, and share it, with credit to Fast Forward.
+[CC BY 4.0](https://github.com/ffwdorg/ai-product-studio/blob/main/LICENSE). Use, adapt, and share it, with credit to Fast Forward.

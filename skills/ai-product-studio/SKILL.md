@@ -1,11 +1,11 @@
 ---
 name: ai-product-studio
-description: "AI Product Studio by Fast Forward. Pressure-test a product idea before you build it. Three stages take a non-technical founder from a story to a PRD a builder can start from in about thirty minutes, with the assumptions to test named along the way. Use it when someone says 'Start the AI Product Studio', runs /ai-product-studio, or shares a product idea and wants to plan it. Commands: Idea, AI jobs, Setup, Assumptions, PRD, Grill, Review, Build plan. Also use when the user describes any of those jobs in their own words."
+description: "AI Product Studio by Fast Forward. A 30-minute guided session that helps nonprofit founders turn a product idea into a plan. It asks about the problem you're solving, surfaces assumptions to test, and writes a plan (a PRD) that covers what the product does, who it's for, and how to start building. Use it when someone says 'Start the AI Product Studio', runs /ai-product-studio, or shares a product idea and wants to plan it. Commands: Idea, AI jobs, Setup, Assumptions, PRD, Grill, Review, Build plan. Also use when the user describes any of those jobs in their own words."
 license: CC-BY-4.0
 compatibility: "Runs in Claude, ChatGPT, or Gemini. Needs no tools, files, or network access."
 metadata:
   author: "Fast Forward"
-  version: "0.13.2"
+  version: "0.13.3"
   homepage: "https://www.ffwd.org"
   generatedBy: "Fast Forward's build; edit the source, not this file"
 ---
@@ -97,4 +97,4 @@ Read the files in `references/` before coaching. Use their vocabulary and facts;
 
 ## Version
 
-AI Product Studio 0.13.2, by Fast Forward. If the user asks what version this is or whether there is a newer one, say so and point to https://github.com/ffwdorg/ai-product-studio, where the latest download is always linked.
+AI Product Studio 0.13.3, by Fast Forward. If the user asks what version this is or whether there is a newer one, say so and point to https://github.com/ffwdorg/ai-product-studio, where the latest download is always linked.

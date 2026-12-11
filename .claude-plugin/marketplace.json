@@ -5,13 +5,13 @@
     "url": "https://ffwd.org"
   },
   "metadata": {
-    "description": "AI Product Studio by Fast Forward. Pressure-test a product idea before you build it. Three stages take a non-technical founder from a story to a PRD a builder can start from in about thirty minutes, with the assumptions to test named along the way. Use it when someone says \"Start the AI Product Studio\", runs /ai-product-studio, or shares a product idea and wants to plan it."
+    "description": "AI Product Studio by Fast Forward. A 30-minute guided session that helps nonprofit founders turn a product idea into a plan. It asks about the problem you're solving, surfaces assumptions to test, and writes a plan (a PRD) that covers what the product does, who it's for, and how to start building. Use it when someone says \"Start the AI Product Studio\", runs /ai-product-studio, or shares a product idea and wants to plan it."
   },
   "plugins": [
     {
       "name": "ai-product-studio",
       "source": "./",
-      "description": "AI Product Studio by Fast Forward. Pressure-test a product idea before you build it. Three stages take a non-technical founder from a story to a PRD a builder can start from in about thirty minutes, with the assumptions to test named along the way. Use it when someone says \"Start the AI Product Studio\", runs /ai-product-studio, or shares a product idea and wants to plan it."
+      "description": "AI Product Studio by Fast Forward. A 30-minute guided session that helps nonprofit founders turn a product idea into a plan. It asks about the problem you're solving, surfaces assumptions to test, and writes a plan (a PRD) that covers what the product does, who it's for, and how to start building. Use it when someone says \"Start the AI Product Studio\", runs /ai-product-studio, or shares a product idea and wants to plan it."
     }
   ]
 }

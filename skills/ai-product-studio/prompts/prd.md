@@ -59,7 +59,14 @@ What goes where.
 
 The word "spec" does not appear.
 
-End with this footer verbatim: "How to use this: it is a first plan, not a finished build spec. Settle the open questions and test a rough version before anyone builds. When you are ready, share it with a technical partner, or make a Build plan for an AI coding tool. Read it through yourself first. It was drafted by AI from what you described, and a builder will follow whatever it says."
+End with this footer verbatim, as a bold line followed by a numbered list:
+
+**Next steps**
+
+1. Read this plan yourself. AI drafted it from what you described.
+2. Answer the open questions at the end of this document.
+3. Test before you build. Check each assumption under Assumptions to Test with the people you serve.
+4. Then build. Working with a technical partner? Send them this document. Using an AI coding tool? Ask the Studio for a Build plan first.
 
 **The note after it,** and nothing else, in this order:
 
