@@ -1,7 +1,7 @@
 {
   "name": "ai-product-studio",
   "description": "AI Product Studio by Fast Forward. A 30-minute guided session that helps nonprofit founders turn a product idea into a plan. It asks about the problem you're solving, surfaces assumptions to test, and writes a plan (a PRD) that covers what the product does, who it's for, and how to start building. Use it when someone says \"Start the AI Product Studio\", runs /ai-product-studio, or shares a product idea and wants to plan it.",
-  "version": "0.13.3",
+  "version": "1.0.0",
   "author": {
     "name": "Fast Forward",
     "url": "https://ffwd.org"
