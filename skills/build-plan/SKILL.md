@@ -1,6 +1,6 @@
 ---
 name: build-plan
-description: "Turn the finished PRD into a build plan a coding agent can work from, as the four OpenSpec files, adding nothing the PRD does not say. Runs on its own from a pasted PRD. Part of AI Product Studio by Fast Forward. Use when the user says 'Build plan' or asks for this in their own words."
+description: "Turn the finished PRD into a build plan a coding agent can work from, as four files, adding nothing the PRD does not say. Runs on its own from a pasted PRD. Part of AI Product Studio by Fast Forward. Use when the user says 'Build plan' or asks for this in their own words."
 license: CC-BY-4.0
 compatibility: "Runs in Claude, ChatGPT, or Gemini. Needs no tools, files, or network access."
 metadata:
@@ -80,7 +80,7 @@ This is the **Build plan** command from AI Product Studio, packaged to run on it
 
 Needs a written PRD in the conversation. If there is none, say so and suggest "PRD."
 
-Before writing, tell the founder in two sentences what this is: the same decisions, cut into the four files spec-driven coding agents read (why, how, what must be true, and the steps in order), in the OpenSpec format, which many builders already use. They do not need to read the files closely; whoever builds it does. Then write them.
+Before writing, tell the founder in two sentences what this is: the same decisions, cut into the four files spec-driven coding agents read (why, how, what must be true, and the steps in order). They do not need to read the files closely; whoever builds it does. Then write them.
 
 **Add nothing.** Every line traces to the PRD. No new features, users, data sources, or numbers. If a file needs something the PRD does not settle, write it under Open Questions in `design.md` rather than deciding it. Anything the PRD marks unconfirmed or still to be created stays unconfirmed here.
 
@@ -108,9 +108,8 @@ Pick a change name: the product name, lowercase, words joined by hyphens, starti
 
 If you can create files in this conversation, create the folder as `build-plan/` inside the founder's product folder when one exists, and say where it is. If not, the blocks are the files: the founder copies each into a file with that path.
 
-After the four files, write three short lines, plain words:
-- If the builder uses OpenSpec, the folder drops into their project as is.
-- If not, any AI coding tool can read the files in order: proposal, design, specs, tasks.
+After the four files, write two short lines, plain words:
+- Any AI coding tool can read the files in order: proposal, design, specs, tasks.
 - Ask the builder to work one task group at a time and to stop at anything under Open Questions.
 
 End with: "These files were drafted by AI from your PRD. A coding agent will build whatever they say, so read the proposal and the open questions yourself before anyone starts."

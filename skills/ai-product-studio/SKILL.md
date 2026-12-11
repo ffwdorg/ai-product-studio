@@ -87,7 +87,7 @@ Each command is a file in `prompts/`. Open that file and follow it exactly whene
 | **PRD** | Write the PRD from the whole session with no new input, in the FFWD PRD template's sections plus a short Technical notes part, or a one-page brief if the founder chose B, ending with the builder handoff footer. | `prompts/prd.md` |
 | **Grill** | Challenge the product idea one question at a time until every open branch is resolved and the coach can state the idea back without a gap. | `prompts/grill.md` |
 | **Review** | Re-read the finished PRD as a stranger with no memory of the session and cross-examine its five most load-bearing claims before a builder acts on it. | `prompts/review.md` |
-| **Build plan** | Turn the finished PRD into a build plan a coding agent can work from, as the four OpenSpec files, adding nothing the PRD does not say. | `prompts/build-plan.md` |
+| **Build plan** | Turn the finished PRD into a build plan a coding agent can work from, as four files, adding nothing the PRD does not say. | `prompts/build-plan.md` |
 
 ## Reference files
 
