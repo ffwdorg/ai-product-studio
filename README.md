@@ -2,7 +2,7 @@
 
 Have a product idea but no tech background? The AI Product Studio is a 30-minute guided session that helps nonprofit founders turn a product idea into a plan. The Studio, compatible with Claude, ChatGPT, and Gemini, walks you through questions about the problem you're solving and surfaces assumptions to test. You'll leave with a plan that covers what your product does, who it's for, and how to start building.
 
-The AI Product Studio is built by [Fast Forward](https://ffwd.org/), an organization focused on scaling mission-driven AI. The tool uses the same lens Fast Forward applies to tech nonprofits. Fast Forward never sees what you type in a session. Your AI provider's privacy terms still apply.
+The AI Product Studio is built by [Fast Forward](https://ffwd.org/), an organization that empowers nonprofits building tech and AI for humanity. Fast Forward never sees what you type in a session. Your AI provider's privacy terms still apply.
 
 ## How to install the Studio
 
@@ -18,7 +18,7 @@ Once the zip is uploaded, start a new chat and type **Start the AI Product Studi
 
 ### Claude Code
 
-If you're installing the Studio through Claude Code, run these two commands in your terminal, one at a time. The first tells Claude Code where the Studio lives. The second installs it.
+If you're installing the Studio through Claude Code, run these two commands in your terminal, one at a time. The first command tells Claude Code where the Studio lives. The second installs it.
 
 ```
 claude plugin marketplace add ffwdorg/ai-product-studio
@@ -34,7 +34,7 @@ Then open a new Claude Code session. Type `/ai-product-studio` and select it fro
 
 The Studio isn't designed to create a finished build plan. The tool helps you refine your product idea, surface assumptions, and figure out where to start building.
 
-Leave out any personal identifying information, including: names, contact details, and case records. If the Studio sees any, it will stop and ask you to remove those details. But it's best not to provide the information at all.
+Leave out any personal identifying information, including: names, contact details, and case records. If the Studio sees any, it will stop and ask you to remove those details.
 
 ## How the Studio works
 
@@ -78,7 +78,7 @@ Using Claude Code? Run `claude plugin update ai-product-studio@ai-product-studio
 
 ## Help us improve
 
-Tell us [how the session went](https://survey.ffwd.org/ai-product-studio), even if you stopped midway. It will only take two minutes.
+Tell us [how the session went](https://survey.ffwd.org/ai-product-studio), even if you stopped partway. It will only take two minutes.
 
 If you encounter an urgent fix, please email [hello@ffwd.org](mailto:hello@ffwd.org) or [open an issue in GitHub](https://github.com/ffwdorg/ai-product-studio/issues).
 
